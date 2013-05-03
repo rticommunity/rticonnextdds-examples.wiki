@@ -1,4 +1,5 @@
 ## RTI Community Examples Repository
+### Purpose
 The purpose of this document is to explain the process for adding new examples to the RTI Community Examples Repository maintained in GitHub. 
 ### Location of the Examples Repository
 The Examples Repository is located in [https://github.com/rticommunity](https://github.com/rticommunity). It is composed of a set of Git repositories that include examples of different features of RTI products.
