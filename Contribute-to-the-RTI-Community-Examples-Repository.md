@@ -1,6 +1,6 @@
 ## Purpose
 The purpose of this document is to explain the process for adding new examples to the RTI Community Examples Repository maintained in GitHub. 
-### Location of the Examples Repository
+## Location of the Examples Repository
 The Examples Repository is located in [https://github.com/rticommunity](https://github.com/rticommunity). It is composed of a set of Git repositories that include examples of different features of RTI products.
 
 The examples added to these repositories will “automatically” be posted to the [examples section](http://community.rti.com/examples) of the Community Portal, which can be found in http://community.rti.com/examples. The Community Portal server maintains a synchronized copy of each of these repositories, but the process of adding a new examples is not fully automated and must be done by hand on the community portal as described below.
@@ -37,6 +37,8 @@ Once you have installed Git, you can configure your settings. Open a terminal an
 If you want to start collaborating adding or modifying examples of one of our GitHub repositories, you will need to "fork" the GitHub repository you want to collaborate on. Forking is not a native Git concept. It is the special name given by GitHub to server-side clones. This clone provides the user a place to push changes without affecting the original repository until the changes are ready to be merged. 
 
 To fork a repository, log in to GitHub and look for the repository you want to fork (e.g., [rticonnextdds-examples](https://github.com/rticommunity/rticonnextdds-examples)). Once you are in the repository webpage, look for the "Fork" button (see Figure) and click on it.
+
+
 
 Wait a few seconds and you will see the forked repository in your account.
 
