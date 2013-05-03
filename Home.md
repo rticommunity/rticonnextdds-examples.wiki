@@ -38,7 +38,7 @@ If you want to start collaborating adding or modifying examples of one of our Gi
 
 To fork a repository, log in to GitHub and look for the repository you want to fork (e.g., [rticonnextdds-examples](https://github.com/rticommunity/rticonnextdds-examples)). Once you are in the repository webpage, look for the "Fork" button (see Figure) and click on it.
 
-
+![Fork GitHub repository](http://community.rti.com/sites/default/files/users/Fernando%20Garcia/github/fork.png)
 
 Wait a few seconds and you will see the forked repository in your account.
 
@@ -50,15 +50,18 @@ Open the GitHub application and login with the user you created. You should see 
 
 Once you can see the repository, click on the "Clone to Computer Button" and select the directory where you want to download it.
 
+![Clone GitHub repository](http://community.rti.com/sites/default/files/users/Fernando%20Garcia/github/clone_repository.png)
+
 ##### Clone the Forked Repository Using Command Line Tools
 To clone the repository you just forked using the command line, go to your account on [http://github.com](http://github.com) and look for the repository you just forked. If, for instance, your account is fgaranda and the repository you forked is rticonnextdds-examples, the repository should be located in [http://github.com/fgaranda/rticonnextdds-examples](http://github.com/fgaranda/rticonnextdds-examples). 
 
 Once you are in the forked repository website, click on HTTP and copy the repository URL (see Figure). This is the URL of the Git repository located in the GitHub servers that we are going to clone.
 
+![Clone GitHub repository](http://community.rti.com/sites/default/files/users/Fernando%20Garcia/github/clone_repository_command_line.png)
+
 Open a terminal and change to the directory where you want to clone the repository. For instance:
 
     cd /home/fgarcia/github
-
 
 And then clone the repository using the URL you copied.
 
@@ -202,6 +205,7 @@ Open your GitHub application and click on the repository you are modifying—in 
 
 Select the files you may have added or modified you want to commit to your local repository. Add a comment describing your changes and click on Commit. Do not click on Sync as well, as that will synchronize the changes with the remote forked repository. We will do that later.
 
+![Commit to GitHub repository](http://community.rti.com/sites/default/files/users/Fernando%20Garcia/github/commit.png)
 
 ##### Commit Changes Using Git Command Line Tools
 Change to the directory where you added the example within the local repository. Run the the git "status" command to see the list of files you have added or modified and are either untracked by the local repository or different to the current version in the repository.
@@ -229,7 +233,7 @@ Likewise, to pull changes from a remote repository use the git “pull” comman
 
 You can list the remote repositories in your repository using 
 
-    git remote.
+    git remote
 
 By default, when you clone a Git repository from a bare repository—like you do when you clone a repository that is in GitHub—the cloned repository automatically includes the bare repository in the list of remote repositories and it calls it origin. If you do not specify the repository you want to push or pull your changes from in the command, Git will assume you want to synchronize with the origin repository.
 
@@ -243,6 +247,7 @@ Once you have done a commit on the files you wanted to add to your local reposit
 
 Click on the "Sync" button and if there are no conflicts you should be able to see the changes pushed in the forked repository in your user's web page on Github.
 
+![Sync GitHub repository](http://community.rti.com/sites/default/files/users/Fernando%20Garcia/github/sync.png)
 
 ##### Push the Changes Using Git Command Line Tools
 Once you have done a commit on the files you wanted to add to your local repository you may push your changes to the forked repository. Most probably, you are the only user pushing to your fork of the repository, but it is always good to check if there are changes in the remote repository before pushing. Use the Git "pull" command for that.
