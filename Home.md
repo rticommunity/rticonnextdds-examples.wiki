@@ -236,6 +236,9 @@ By default, when you clone a Git repository from a bare repository—like you do
 
 Note that when you clone a repository previously forked from [http://github.com/rticommunity](http://github.com/rticommunity), you will be able to synchronize only with the the forked repository (i.e., the repository in your GitHub account). To synchronize your changes with our official (rticommunity) repository you will have to use a different mechanism called Pull Request.
 
+>  You may add the [http://github.com/rticommunity](http://github.com/rticommunity) repository you forked from to the list of remote repositories. This would work to pull changes from the original repository. However to be able to push to the original repository, you will need to be in its contributors list. Pull Request easies the merging process, as you will see later in the document.
+
+
 ###### Push Changes Using the Github application
 Once you have done a commit on the files you wanted to add to your local repository. You will see a box with the list of Unsynced Commits. There you can choose either to undo your commits or to synchronize your changes with the remote forked repository. 
 
