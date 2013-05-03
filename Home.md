@@ -1,17 +1,16 @@
 ## RTI Connext DDS Examples Repository
-### Purpose
 The purpose of this document is to explain the process for adding new examples to the RTI Community Examples Repository maintained in GitHub. 
-### Location of the Examples Repository
+## Location of the Examples Repository
 The Examples Repository is located in [https://github.com/rticommunity](https://github.com/rticommunity). It is composed of a set of Git repositories that include examples of different features of RTI products.
 
 The examples added to these repositories will “automatically” be posted to the [examples section](http://community.rti.com/examples) of the Community Portal, which can be found in http://community.rti.com/examples. The Community Portal server maintains a synchronized copy of each of these repositories, but the process of adding a new examples is not fully automated and must be done by hand on the community portal as described below.
-### Process
-#### Create and Configure GitHub Account
+## Process
+### Create and Configure GitHub Account
 The first thing you will need to do is create a new Github account. 
 1. Go to [http://www.github.com](http://www.github.com)
 2. Pick a username and password and create your new user.
 3. Click on "sign up for free"
-##### Install Git
+#### Install Git
 To manage your GitHub repositories we recommend you to use the GitHub application in your computer. You can download this application from:
 * [http://mac.github.com/](http://mac.github.com/) if you are using Mac (Mac OS X 10.7 and above).
 * [http://windows.github.com/](http://windows.github.com/) if you are using Windows.
@@ -34,7 +33,7 @@ Once you have installed Git, you can configure your settings. Open a terminal an
 
     > Your email address for Git should be the same one associated with your GitHub account. If it is not, see [this guide](https://help.github.com/articles/how-do-i-change-my-primary-email-address) for help adding additional emails to your GitHub account. If you want to keep your email address hidden, [this guide](https://help.github.com/articles/keeping-your-email-address-private) may be useful to you. [[GitHub Installation Guide](https://help.github.com/articles/set-up-git)]
 
-#### Fork a GitHub Repository
+### Fork a GitHub Repository
 If you want to start collaborating adding or modifying examples of one of our GitHub repositories, you will need to "fork" the GitHub repository you want to collaborate on. Forking is not a native Git concept. It is the special name given by GitHub to server-side clones. This clone provides the user a place to push changes without affecting the original repository until the changes are ready to be merged. 
 
 To fork a repository, log in to GitHub and look for the repository you want to fork (e.g., [rticonnextdds-examples](https://github.com/rticommunity/rticonnextdds-examples)). Once you are in the repository webpage, look for the "Fork" button (see Figure) and click on it.
@@ -43,15 +42,15 @@ To fork a repository, log in to GitHub and look for the repository you want to f
 
 Wait a few seconds and you will see the forked repository in your account.
 
-##### Clone Forked Repository in Your Computer
+#### Clone Forked Repository in Your Computer
 Once you have forked the repository (once it has been placed in your GitHub account) you will need to clone the repository in your computer to get a local copy you can work with.
 
-###### Clone the Forked Repository Using the GitHub Application
+##### Clone the Forked Repository Using the GitHub Application
 Open the GitHub application and login with the user you created. You should see all the repositories you have in your account, including the one you just forked. If you are not able to see the forked repository, click on the refresh icon. 
 
 Once you can see the repository, click on the "Clone to Computer Button" and select the directory where you want to download it.
 
-###### Clone the Forked Repository Using Command Line Tools
+##### Clone the Forked Repository Using Command Line Tools
 To clone the repository you just forked using the command line, go to your account on [http://github.com](http://github.com) and look for the repository you just forked. If, for instance, your account is fgaranda and the repository you forked is rticonnextdds-examples, the repository should be located in [http://github.com/fgaranda/rticonnextdds-examples](http://github.com/fgaranda/rticonnextdds-examples). 
 
 Once you are in the forked repository website, click on HTTP and copy the repository URL (see Figure). This is the URL of the Git repository located in the GitHub servers that we are going to clone.
@@ -65,7 +64,7 @@ And then clone the repository using the URL you copied.
 
     git clone https://github.com/fgaranda/rticonnextdds-examples.git
 
-#### Create a New Example
+### Create a New Example
 Now that you have a clone (local copy) of the forked repository you want to contribute to, you can start editing examples. In this section we explain some conventions to follow when creating or modifying an example.
 
 Under [http://github.com/rticommunity](http://github.com/rticommunity) you will find different examples repositories—they include `-example` in their name. Each of these repositories corresponds to an RTI product (e.g.,  rticonnextdds-examples corresponds to RTI Connext DDS Core). Make sure you choose the right repository before adding a new example.
@@ -87,10 +86,10 @@ In the following lines we describe the rticonnextdds-examples repository structu
         * _java/_
     * _polling_read/_
 
-##### Naming your example
+#### Naming your example
 Choose a self-explanatory name for your example. Our goal is to make it easier for users to find something matching their use case. Remember to use camelcase (in lowercase) in directory names.
 
-##### Coding your example
+#### Coding your example
 When coding your example take into account the following guidelines:
 
 1. **IDL file, Data Type, and Topic names.**
@@ -140,8 +139,8 @@ When coding your example take into account the following guidelines:
     
     It is better to implement a great example in one language than implementing a good example in ten languages. You can always iterate and translate the example afterwards. Other people can contribute on this later as well.
 
-##### Documenting your example
-###### README.txt
+#### Documenting your example
+##### README.txt
 Every example must include a README.txt in the example's top directory describing the example and the concept it illustrates. This document must provide enough information for users to know whether the example meets their needs without looking at the code. We will use the contents of this file later to include the example in the RTI Community Portal [examples section](http://community.rti.com/examples).
 
 Your README.txt should follow this structure (you can take Time Based Filter example README.txt file as an example) 
@@ -154,7 +153,7 @@ Your README.txt should follow this structure (you can take Time Based Filter exa
 
     Explain how the code applies the concepts explained above.
 
-###### Comment your code
+##### Comment your code
 
 Comment your code when coding the example—do not be shy. Please, take into account that the example may be browsed by many kinds of users, including people that know nothing about our product. Use following tips to decide when and how to add a comment:
 
@@ -172,8 +171,8 @@ Comment your code when coding the example—do not be shy. Please, take into acc
 * Do not use C++-style comments in C.
 * Comment out the code to change QoS settings programmatically.
 
-#### Push New (Or Changes to an existing) Example to the RTI Community GitHub Repository
-##### Add Your New Example to Your Local Repository
+### Push New (Or Changes to an existing) Example to the RTI Community GitHub Repository
+#### Add Your New Example to Your Local Repository
 Once you have cloned your forked repository from GitHub you can start adding new examples or editing existing examples. For instance, let's assume you want to add a new example to the repository called Custom Transport to the rticonnextdds-examples repository, which we are only going to implement in C.
 
 First, you will need to create a new directory for the example.
@@ -197,14 +196,14 @@ This is what your example directory structure should look like:
         * _custom_transport.c_ 
         * _custom_transport.h_
 
-##### Commit Changes to your Local Repository
-###### Commit Changes Using the GitHub Application
+#### Commit Changes to your Local Repository
+##### Commit Changes Using the GitHub Application
 Open your GitHub application and click on the repository you are modifying—in this case rticonnextdds-examples. Once in the repository view, if you click on Changes, you will see all the repositories that have neither been committed to your local repository nor synchronized with the remote forked repository.
 
 Select the files you may have added or modified you want to commit to your local repository. Add a comment describing your changes and click on Commit. Do not click on Sync as well, as that will synchronize the changes with the remote forked repository. We will do that later.
 
 
-###### Commit Changes Using Git Command Line Tools
+##### Commit Changes Using Git Command Line Tools
 Change to the directory where you added the example within the local repository. Run the the git "status" command to see the list of files you have added or modified and are either untracked by the local repository or different to the current version in the repository.
 
     git status
@@ -217,7 +216,7 @@ Now, using the git "add" command, let the Git repository now the files you have 
     git add README.txt c
     # Adds both the README.txt file and everything under the c directory.
 
-##### Sync (Push) Changes to your Fork Repository
+#### Sync (Push) Changes to your Fork Repository
 Git is a distributed revision control system. It takes a peer-to-peer approach to version control. When you commit your changes—as you would do in a centralized revision control system like CVS—you do not commit your changes to any central repository—you commit them locally to the repository you cloned in your computer. This means you can keep track of all the changes you make, with all the advantages of the use of revision control systems, without compromising the integrity of the GitHub repository from which we ship our examples.
 
 In Git you can configure remote repositories, so you can synchronize your changes with different repositories. To push your changes to a remote repository use the git “push” command:
@@ -239,13 +238,13 @@ Note that when you clone a repository previously forked from [http://github.com/
 >  You may add the [http://github.com/rticommunity](http://github.com/rticommunity) repository you forked from to the list of remote repositories. This would work to pull changes from the original repository. However to be able to push to the original repository, you will need to be in its contributors list. Pull Request easies the merging process, as you will see later in the document.
 
 
-###### Push Changes Using the Github application
+##### Push Changes Using the Github application
 Once you have done a commit on the files you wanted to add to your local repository. You will see a box with the list of Unsynced Commits. There you can choose either to undo your commits or to synchronize your changes with the remote forked repository. 
 
 Click on the "Sync" button and if there are no conflicts you should be able to see the changes pushed in the forked repository in your user's web page on Github.
 
 
-###### Push the Changes Using Git Command Line Tools
+##### Push the Changes Using Git Command Line Tools
 Once you have done a commit on the files you wanted to add to your local repository you may push your changes to the forked repository. Most probably, you are the only user pushing to your fork of the repository, but it is always good to check if there are changes in the remote repository before pushing. Use the Git "pull" command for that.
 
     git pull
@@ -256,9 +255,9 @@ Now that you have checked there are no conflicts with the code you are going to 
 
 You should be now able to see the changes pushed in the forked repository in your user's web page on GitHub—in our example http://github.com/fgarcia/rticonnextdds-examples.
 
-##### Pull Request
+#### Pull Request
 
 To synchronize your changes with the RTI Community Example Repository in GitHub you will have to use a mechanism called Pull Request. That is, requesting the repository collaborators to review the changes you made in your forked repository and merge them onto the original repository.
 
-#### Posting the Example to the RTI Community Portal
+### Posting the Example to the RTI Community Portal
 Once we have reviewed your pull request, we will add your new example to the [examples section](http://community.rti.com/examples) in the RTI Community Portal. We will base the example description on the README.txt fIle you added .
