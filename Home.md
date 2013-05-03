@@ -186,7 +186,7 @@ Create a directory for each language in which the example is implemented—in th
 
     mkdir c
 
-Now, change to the c directory and add the C files of your example includes. Add also the  README.txt file describing how to build and run the C example (see the guidelines mentioned in the "Coding Example" section in this document).
+Now, change to the c directory and add the C files of your example includes. Add also the  README.txt file describing how to build and run the C example (see the guidelines mentioned in the "[Coding Your Example](https://github.com/rticommunity/rticonnextdds-examples/wiki#coding-your-example)" section in this document).
 
 This is what your example directory structure should look like:
 * _/path/to/rticonnextdds-examples/examples/custom_transport/_
