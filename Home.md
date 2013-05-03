@@ -3,7 +3,7 @@ The purpose of this document is to explain the process for adding new examples t
 ## Location of the Examples Repository
 The Examples Repository is located in [https://github.com/rticommunity](https://github.com/rticommunity). It is composed of a set of Git repositories that include examples of different features of RTI products.
 
-The examples added to these repositories will “automatically” be posted to the [examples section](http://community.rti.com/examples) of the Community Portal, which can be found in http://community.rti.com/examples. The Community Portal server maintains a synchronized copy of each of these repositories, but the process of adding a new examples is not fully automated and must be done by hand on the community portal as described below.
+The examples added to these repositories will “automatically” be posted to the examples section of the Community Portal, which can be found in http://community.rti.com/examples. The Community Portal server maintains a synchronized copy of each of these repositories, but the process of adding a new examples is not fully automated and must be done by hand on the community portal as described below.
 ## Process
 ### Create and Configure GitHub Account
 The first thing you will need to do is create a new Github account. 
