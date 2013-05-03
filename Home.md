@@ -1,4 +1,4 @@
-## RTI Community Examples Repository
+## RTI Connext DDS Examples Repository
 ### Purpose
 The purpose of this document is to explain the process for adding new examples to the RTI Community Examples Repository maintained in GitHub. 
 ### Location of the Examples Repository
