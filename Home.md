@@ -7,9 +7,11 @@ The examples added to these repositories will “automatically” be posted to t
 ## Process
 ### Create and Configure GitHub Account
 The first thing you will need to do is create a new Github account. 
+
 1. Go to [http://www.github.com](http://www.github.com)
 2. Pick a username and password and create your new user.
 3. Click on "sign up for free"
+
 #### Install Git
 To manage your GitHub repositories we recommend you to use the GitHub application in your computer. You can download this application from:
 * [http://mac.github.com/](http://mac.github.com/) if you are using Mac (Mac OS X 10.7 and above).
