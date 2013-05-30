@@ -79,7 +79,7 @@ In the following lines we describe the rticonnextdds-examples repository structu
 * _rticonnextdds-examples/_ — Top level directory.
     * _README.md_ — Description of the repository. This description is parsed and used in the GitHub website.
     * _examples/_ — Directory containing all the examples in the repository.
-    * _content_filtered_topic/_ — Example on how to use Content Filtered Topics. We use camelcase (in lowercase) for our directory names. Note also that we use lowercase for languages directory names (e.g., c, c++, java).
+    * _content_filtered_topic/_ — Example on how to use Content Filtered Topics. We use snake case (in lowercase) for our directory names. Note also that we use lowercase for languages directory names (e.g., c, c++, java).
         * _README.txt_ — Describes the concept the example illustrates and the overall architecture/approach used by the example. This description is common to all the languages.
         * _c/_ — C implementation of the example
             * _README.txt_ — Explains how to build and run the C example. README.txt files under each language's folder (e.g., c, c++, java, etc.). These files include specific instructions for each of language.
@@ -92,7 +92,7 @@ In the following lines we describe the rticonnextdds-examples repository structu
     * _polling_read/_
 
 #### Naming your example
-Choose a self-explanatory name for your example. Our goal is to make it easier for users to find something matching their use case. Remember to use camelcase (in lowercase) in directory names.
+Choose a self-explanatory name for your example. Our goal is to make it easier for users to find something matching their use case. Remember to use snake case (in lowercase) in directory names.
 
 #### Coding your example
 When coding your example take into account the following guidelines:
