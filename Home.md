@@ -214,13 +214,17 @@ Change to the directory where you added the example within the local repository.
 
     git status
 
-Now, using the git "add" command, let the Git repository now the files you have added or modified you want commit. Note that even modified files must be added using this command—git add is basically used to specify the files that need staged for the next commit. Git add works both with files and directories. When adding directory, everything under the directory specified will be recursively added. For instance:
+Now, using the git "add" command, let the Git repository now the files you have added or modified you want commit. Note that even modified files must be added using this command—git add is basically used to specify the files that need staged for the next commit. Git "add" works both with files and directories. When adding directory, everything under the directory specified will be recursively added. For instance:
 
     git add custom_transport 
     # Adds everything under the custom_transport directory
 
     git add README.txt c
     # Adds both the README.txt file and everything under the c directory.
+
+At this point, the changes you have added are staged for the next commit. You can go ahead and run git commit. Use the -m parameter to describe the changes you have made.
+
+    git commit -m "Added custom_transport example"
 
 #### Sync (Push) Changes to your Fork Repository
 Git is a distributed revision control system. It takes a peer-to-peer approach to version control. When you commit your changes—as you would do in a centralized revision control system like CVS—you do not commit your changes to any central repository—you commit them locally to the repository you cloned in your computer. This means you can keep track of all the changes you make, with all the advantages of the use of revision control systems, without compromising the integrity of the GitHub repository from which we ship our examples.
