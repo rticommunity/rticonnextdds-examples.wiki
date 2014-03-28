@@ -264,7 +264,7 @@ Now that you have checked there are no conflicts with the code you are going to 
 
     git push
 
-You should be now able to see the changes pushed in the forked repository in your user's web page on GitHub—in our example http://github.com/fgarcia/rticonnextdds-examples.
+You should be now able to see the changes pushed in the forked repository in your user's web page on GitHub—in our example http://github.com/fgaranda/rticonnextdds-examples.
 
 #### Pull Request
 
