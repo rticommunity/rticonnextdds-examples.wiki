@@ -33,7 +33,7 @@ Once you have installed Git, you can configure your settings. Open a terminal an
 
         git config --global user.email "your_email@example.com"
 
-    > Your email address for Git should be the same one associated with your GitHub account. If it is not, see [this guide](https://help.github.com/articles/how-do-i-change-my-primary-email-address) for help adding additional emails to your GitHub account. If you want to keep your email address hidden, [this guide](https://help.github.com/articles/keeping-your-email-address-private) may be useful to you. [[GitHub Installation Guide](https://help.github.com/articles/set-up-git)]
+    > Your email address for Git should be the same one associated with your GitHub account. If it is not, see [this guide](https://help.github.com/articles/changing-your-primary-email-address) for help adding additional emails to your GitHub account. If you want to keep your email address hidden, [this guide](https://help.github.com/articles/keeping-your-email-address-private) may be useful to you. [[GitHub Installation Guide](https://help.github.com/articles/set-up-git)]
 
 ### Fork a GitHub Repository
 If you want to start collaborating adding or modifying examples of one of our GitHub repositories, you will need to "fork" the GitHub repository you want to collaborate on. Forking is not a native Git concept. It is the special name given by GitHub to server-side clones. This clone provides the user a place to push changes without affecting the original repository until the changes are ready to be merged. 
