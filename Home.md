@@ -270,6 +270,8 @@ You should be now able to see the changes pushed in the forked repository in you
 
 To synchronize your changes with the RTI Community Example Repository in GitHub you will have to use a mechanism called Pull Request. That is, requesting the repository collaborators to review the changes you made in your forked repository and merge them onto the original repository.
 
+> In order to accept your pull request, we need you to sign a Contributor License Agreement (CLA). Complete your CLA here: http://community.rti.com/cla. You only need to do this once, we cross-check your Github username with the list of contributors who have signed the CLA.
+
 To submit a Pull Request, go to your fork's webpage on Github and click on the "Pull Request" button.
 
 ![Submit a Pull Request](http://community.rti.com/sites/default/files/users/Fernando%20Garcia/github/pull_request.png)
