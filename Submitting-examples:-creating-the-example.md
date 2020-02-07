@@ -64,9 +64,13 @@ that language.
                     Subscriber application if the file generated does not need
                     to be modified.
 
-            -   `c++/`
+            -   `c++/` — Traditional C++ implementation (C++98)
 
-            -   `java/`
+            -   `c++03/` — Modern C++ implementation (C++03)
+
+            -   `cs/` — C# implementation 
+
+            -   `java/` — Java implementation 
 
         -   `polling_read/`
 
