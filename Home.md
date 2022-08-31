@@ -4,6 +4,23 @@
 The purpose of this document is to explain the process for adding new examples
 to the RTI Community Examples Repository maintained in GitHub.
 
+### Cloning the repository
+
+In this repository we are using [git-submodules]. This `git` feature allows us
+to include other repositories into this one without the need of having
+duplicated files. So in order to use the repository, please run the following
+command:
+
+```bash
+git clone --recurse-submodules https://github.com/rticommunity/rticonnextdds-examples.git
+```
+
+If you already have the repository cloned, run this instead:
+
+```bash
+git submodule update --init --recursive
+```
+
 ## Location of the Examples Repository
 
 The Examples Repository is located in [rticommunity github][rti-github]. It is
@@ -19,5 +36,6 @@ portal as described in the following sections. You can access all of them in
 the sidebar. Also the previous and following topic will be available at the end
 of each page.
 
+[git-submodules]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
 [rti-github]: https://github.com/rticommunity
 [rti-community]: http://community.rti.com/examples

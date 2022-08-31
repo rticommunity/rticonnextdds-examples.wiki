@@ -1,6 +1,6 @@
 1.  [Home](https://github.com/rticommunity/rticonnextdds-examples/wiki)
 
-2.  [Submitting examples](https://github.com/rticommunity/rticonnextdds-examples/wiki/Submitting-examples)
+2.  [Submitting examples](https://github.com/rticommunity/rticonnextdds-examples/wiki/Submitting-Examples)
 
     1.  [Setting up the environment](https://github.com/rticommunity/rticonnextdds-examples/wiki/Submitting-Examples:-Setting-up-the-Environment)
 
