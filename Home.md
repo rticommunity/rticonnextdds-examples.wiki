@@ -21,6 +21,22 @@ If you already have the repository cloned, run this instead:
 git submodule update --init --recursive
 ```
 
+### Switching branches
+
+The branch switching is also affected by the [git-submodules] feature. In order
+to properly switch to another branch with the specific branch submodules commits
+run:
+
+```bash
+git switch --recurse-submodules <branch>
+```
+
+or in git versions previous to `2.23`:
+
+```bash
+git checkout --recurse-submodules <branch>
+```
+
 ## Location of the Examples Repository
 
 The Examples Repository is located in [rticommunity github][rti-github]. It is
